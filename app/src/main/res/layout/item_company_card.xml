@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="3dp"
+    android:foreground="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:background="@color/white">
+
+        <!-- LOGO CÔNG TY -->
+        <ImageView
+            android:id="@+id/img_company_logo"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:src="@drawable/ic_company_default"
+            android:scaleType="centerCrop"
+            android:background="@drawable/avatar_circle_shadow"
+            android:padding="4dp"
+            android:layout_alignParentStart="true" />
+
+        <!-- TÊN CÔNG TY -->
+        <TextView
+            android:id="@+id/tv_company_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="FPT Software"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="@color/black"
+            android:layout_toEndOf="@id/img_company_logo"
+            android:layout_marginStart="12dp" />
+
+        <!-- NÚT SAVE -->
+        <ImageView
+            android:id="@+id/btn_save_company"
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:src="@drawable/ic_bookmark_outline"
+            android:padding="4dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="4dp" />
+
+        <!-- ICON SỬA -->
+        <ImageView
+            android:id="@+id/btn_edit"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_edit"
+            app:tint="@color/blue"
+            android:layout_toStartOf="@id/btn_save_company"
+            android:layout_marginEnd="12dp"
+            android:padding="4dp"
+            android:background="?attr/selectableItemBackgroundBorderless" />
+
+        <!-- ICON XÓA -->
+        <ImageView
+            android:id="@+id/btn_delete"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_delete"
+            app:tint="@color/red"
+            android:layout_toStartOf="@id/btn_edit"
+            android:layout_marginEnd="8dp"
+            android:padding="4dp"
+            android:background="?attr/selectableItemBackgroundBorderless" />
+
+        <!-- Lĩnh vực -->
+        <TextView
+            android:id="@+id/tv_company_field"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lĩnh vực: Công nghệ thông tin"
+            android:textSize="14sp"
+            android:textColor="#555555"
+            android:layout_below="@id/tv_company_name"
+            android:layout_marginTop="6dp"
+            android:layout_toEndOf="@id/img_company_logo"
+            android:layout_marginStart="12dp" />
+
+        <!-- Địa chỉ -->
+        <TextView
+            android:id="@+id/tv_company_address"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Địa chỉ: Hà Nội"
+            android:textSize="13sp"
+            android:textColor="#777777"
+            android:layout_below="@id/tv_company_field"
+            android:layout_marginTop="4dp"
+            android:layout_toEndOf="@id/img_company_logo"
+            android:layout_marginStart="12dp" />
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

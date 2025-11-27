@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <application
+        android:name=".App"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.JobConnect"
+        tools:targetApi="31">
+
+        <!-- ⚙️ Màn hình khởi động -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 🧾 Đăng ký, Đăng nhập-->
+        <activity android:name=".RegisterActivity" android:exported="false" />
+        <activity android:name=".LoginActivity" android:exported="false" />
+
+        <!-- 🧭 Màn hình chính (điều hướng theo role) -->
+        <activity android:name=".MainActivity" android:exported="false" />
+
+        <!-- 👑 Admin -->
+        <activity android:name=".AdminDashboardActivity" android:exported="false" />
+        <activity android:name=".ManageUserActivity" android:exported="false" />
+        <activity android:name=".ManageCompanyActivity" android:exported="false" />
+        <activity android:name=".ManageJobActivity" android:exported="false" />
+        <activity android:name=".ReportActivity" android:exported="false" />
+        <activity android:name=".EditCompanyActivity"></activity>
+        <activity android:name=".EditJobActivity" />
+        <activity android:name=".ApplicantDetailActivity" />
+        <activity android:name=".AdminChatListActivity" />
+        <activity android:name=".AdminChatActivity" />
+        <activity android:name=".AdminManageAllJobsActivity" />
+
+
+        <!-- 🏢 Nhà tuyển dụng -->
+        <activity android:name=".EmployerDashboardActivity" android:exported="false" />
+        <activity android:name=".AddJobActivity" android:exported="false" />
+        <activity android:name=".JobListActivity" android:exported="false" />
+        <activity android:name=".JobDetailActivity" android:exported="false" />
+        <activity android:name=".ApplicantListActivity" android:exported="false" />
+
+        <!-- 👤 Ứng viên / người dùng -->
+        <activity android:name=".CompanyListActivity" android:exported="false" />
+        <activity android:name=".CompanyDetailActivity" android:exported="false" />
+        <activity android:name=".UserProfileActivity" android:exported="false" />
+        <activity android:name=".CompanyProfileActivity" android:exported="false" />
+        <activity android:name=".CustomerSupportActivity" android:exported="false" />
+        <activity android:name=".CompanyContactActivity" android:exported="false" />
+
+        <!-- ⚙️ Cài đặt -->
+        <activity android:name=".ProfileActivity" />
+        <activity android:name=".MyJobsActivity" />
+        <activity android:name=".SavedJobsActivity" />
+        <activity android:name=".ChangePasswordActivity" />
+        <activity android:name=".LanguageActivity" />
+        <activity android:name=".SettingsActivity" />
+        <activity android:name=".SavedCompaniesActivity" />
+        <activity android:name=".NotificationActivity" />
+
+    </application>
+</manifest>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- DARK MODE = nền xanh đậm -->
+    <item android:state_checked="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#2C3E50"/>
+            <corners android:radius="50dp"/>
+            <size android:height="28dp"/>
+        </shape>
+    </item>
+
+    <!-- LIGHT MODE = nền vàng nhạt -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#FFCC33"/>
+            <corners android:radius="50dp"/>
+            <size android:height="28dp"/>
+        </shape>
+    </item>
+
+</selector>

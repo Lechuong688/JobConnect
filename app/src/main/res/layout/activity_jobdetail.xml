@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".JobDetailActivity">
+
+    <!-- ====================== TOOLBAR ====================== -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/white"
+        android:elevation="4dp"
+        android:layout_alignParentTop="true">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/btn_back"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/ic_arrow_back"
+                android:layout_centerVertical="true"
+                android:padding="8dp"
+                android:contentDescription="@string/job_detail_back_button_desc"
+                android:background="?attr/selectableItemBackgroundBorderless"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/job_detail_title"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_toEndOf="@id/btn_back"
+                android:layout_marginStart="16dp"
+                android:layout_centerVertical="true"/>
+
+            <ImageView
+                android:id="@+id/btn_share"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/ic_share"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:padding="8dp"
+                android:layout_marginEnd="8dp"
+                android:contentDescription="@string/job_detail_share_button_desc"
+                android:background="?attr/selectableItemBackgroundBorderless"/>
+
+            <ImageView
+                android:id="@+id/btn_bookmark"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/ic_bookmark_outline"
+                android:layout_toStartOf="@id/btn_share"
+                android:layout_centerVertical="true"
+                android:padding="8dp"
+                android:contentDescription="@string/job_detail_bookmark_button_desc"
+                android:background="?attr/selectableItemBackgroundBorderless"/>
+
+        </RelativeLayout>
+    </com.google.android.material.appbar.MaterialToolbar>
+
+    <!-- ====================== FOOTER APPLY ====================== -->
+    <LinearLayout
+        android:id="@+id/footer_apply"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:padding="16dp"
+        android:background="@color/white"
+        android:elevation="8dp">
+
+        <Button
+            android:id="@+id/btn_apply"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/job_detail_apply_now_button"
+            android:backgroundTint="@color/colorPrimary"
+            android:textColor="@color/white"
+            android:paddingVertical="14dp"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:cornerRadius="8dp" />
+    </LinearLayout>
+
+    <!-- ====================== SCROLL VIEW ====================== -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/toolbar"
+        android:layout_above="@id/footer_apply"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- ================= HEADER JOB INFO ================= -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:padding="20dp"
+                android:background="#F9FAFB">
+
+                <ImageView
+                    android:id="@+id/img_company_logo"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/company_logo_placeholder"
+                    android:layout_marginBottom="12dp"
+                    android:background="#E2E8F0"
+                    android:padding="10dp"/>
+
+                <TextView
+                    android:id="@+id/tv_job_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/job_detail_placeholder_job_title"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/black"
+                    android:textAlignment="center"/>
+
+                <TextView
+                    android:id="@+id/tv_company_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/job_detail_placeholder_company_name"
+                    android:textSize="16sp"
+                    android:textColor="#4B5563"
+                    android:layout_marginTop="4dp"/>
+
+                <TextView
+                    android:id="@+id/tv_salary"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/job_detail_placeholder_salary"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#10B981"
+                    android:layout_marginTop="8dp"/>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="12dp">
+
+                    <TextView
+                        android:id="@+id/tv_location"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/job_detail_placeholder_location"
+                        android:drawableStart="@drawable/ic_location"
+                        android:drawablePadding="6dp"
+                        android:textColor="#6B7280"
+                        android:layout_marginEnd="16dp"
+                        android:gravity="center_vertical"/>
+
+                    <TextView
+                        android:id="@+id/tv_job_type"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/job_detail_placeholder_job_type"
+                        android:drawableStart="@drawable/ic_time"
+                        android:drawablePadding="6dp"
+                        android:textColor="#6B7280"
+                        android:gravity="center_vertical"/>
+                </LinearLayout>
+
+                <!-- ================== NGÀY ĐĂNG ================== -->
+                <TextView
+                    android:id="@+id/tv_posted_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Đăng 2 ngày trước"
+                    android:textSize="13sp"
+                    android:textColor="#6B7280"
+                    android:layout_marginTop="10dp"
+                    android:alpha="0.8"/>
+
+                <!-- ================== TAGS ================== -->
+                <LinearLayout
+                    android:id="@+id/tags_container"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="8dp">
+
+                    <TextView
+                        android:id="@+id/tv_chip_1"
+                        style="@style/ChipStyle.Small"
+                        android:visibility="gone"/>
+
+                    <TextView
+                        android:id="@+id/tv_chip_2"
+                        style="@style/ChipStyle.Small"
+                        android:visibility="gone"/>
+
+                    <TextView
+                        android:id="@+id/tv_chip_3"
+                        style="@style/ChipStyle.Small"
+                        android:visibility="gone"/>
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- ================= DETAIL CONTENT ================= -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    style="@style/DetailSectionTitle"
+                    android:text="@string/job_detail_description_title"/>
+                <TextView
+                    android:id="@+id/tv_job_description"
+                    style="@style/DetailSectionContent"
+                    android:text="@string/job_detail_placeholder_description_content"/>
+
+                <TextView
+                    style="@style/DetailSectionTitle"
+                    android:layout_marginTop="20dp"
+                    android:text="@string/job_detail_requirements_title"/>
+                <TextView
+                    android:id="@+id/tv_job_requirements"
+                    style="@style/DetailSectionContent"
+                    android:text="@string/job_detail_placeholder_requirements_content"/>
+
+                <TextView
+                    style="@style/DetailSectionTitle"
+                    android:layout_marginTop="20dp"
+                    android:text="@string/job_detail_benefits_title"/>
+                <TextView
+                    android:id="@+id/tv_job_benefits"
+                    style="@style/DetailSectionContent"
+                    android:text="@string/job_detail_placeholder_benefits_content"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>

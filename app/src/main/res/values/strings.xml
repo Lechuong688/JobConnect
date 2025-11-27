@@ -1,0 +1,631 @@
+<resources>
+    <string name="app_name">JobConnect</string>
+    <!-- Main Activity -->
+    <string name="main_welcome">Chào mừng đến với App</string>
+    <string name="main_subtitle">Quản lý thông tin và hỗ trợ khách hàng</string>
+    <string name="main_version">Version 1.0</string>
+
+    <!-- Menu Items -->
+    <string name="menu_user_profile">Thông tin cá nhân</string>
+    <string name="menu_user_profile_desc">Cập nhật thông tin của bạn</string>
+    <string name="menu_customer_support">Chăm sóc khách hàng</string>
+    <string name="menu_customer_support_desc">Hỗ trợ 24/7, Chat, FAQ</string>
+    <string name="menu_button_enter">Vào</string>
+
+
+    <!-- Form Hints -->
+    <string name="hint_full_name">Nhập họ và tên</string>
+    <string name="hint_email">example@email.com</string>
+    <string name="hint_phone">0123456789</string>
+    <string name="hint_address">Nhập địa chỉ của bạn</string>
+    <string name="hint_message">Nhập tin nhắn...</string>
+
+    <!-- Buttons -->
+    <string name="btn_save">Lưu thay đổi</string>
+    <string name="btn_cancel">Hủy</string>
+    <string name="btn_send">Gửi</string>
+    <string name="btn_call">Gọi ngay</string>
+    <string name="btn_send_email">Gửi email</string>
+
+    <!-- Validation Messages -->
+    <string name="error_name_required">Vui lòng nhập họ tên</string>
+    <string name="error_email_invalid">Email không hợp lệ</string>
+    <string name="error_phone_invalid">Số điện thoại không hợp lệ</string>
+    <string name="error_message_empty">Vui lòng nhập nội dung tin nhắn</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_updated">Cập nhật thông tin thành công!</string>
+    <string name="success_message_sent">Tin nhắn đã được gửi! Chúng tôi sẽ phản hồi sớm.</string>
+
+    <!-- Customer Support Activity -->
+    <string name="support_title">Chăm Sóc Khách Hàng</string>
+    <string name="support_subtitle">Chúng tôi luôn sẵn sàng hỗ trợ bạn 24/7</string>
+
+    <!-- Tabs -->
+    <string name="tab_chat">Chat</string>
+    <string name="tab_faq">FAQ</string>
+    <string name="tab_contact">Liên hệ</string>
+
+    <!-- Chat Section -->
+    <string name="chat_greeting">Xin chào! Tôi có thể giúp gì cho bạn?</string>
+
+    <!-- FAQ Section -->
+    <string name="faq_question_1">Làm thế nào để đặt hàng?</string>
+    <string name="faq_answer_1">Bạn có thể đặt hàng qua ứng dụng bằng cách chọn sản phẩm và thêm vào giỏ hàng, sau đó tiến hành thanh toán.</string>
+
+    <string name="faq_question_2">Thời gian giao hàng là bao lâu?</string>
+    <string name="faq_answer_2">Thời gian giao hàng thông thường là 2-3 ngày làm việc đối với nội thành và 3-5 ngày đối với ngoại thành.</string>
+
+    <string name="faq_question_3">Chính sách đổi trả như thế nào?</string>
+    <string name="faq_answer_3">Bạn có thể đổi trả sản phẩm trong vòng 7 ngày kể từ ngày nhận hàng nếu sản phẩm còn nguyên vẹn và chưa sử dụng.</string>
+
+    <string name="faq_question_4">Các phương thức thanh toán được hỗ trợ?</string>
+    <string name="faq_answer_4">Chúng tôi hỗ trợ thanh toán qua COD, chuyển khoản ngân hàng, ví điện tử (Momo, ZaloPay) và thẻ tín dụng.</string>
+
+    <string name="faq_question_5">Làm sao để theo dõi đơn hàng?</string>
+    <string name="faq_answer_5">Bạn có thể theo dõi đơn hàng trong mục \"Đơn hàng của tôi\" trên ứng dụng. Chúng tôi sẽ cập nhật trạng thái đơn hàng theo thời gian thực.</string>
+
+    <!-- Contact Section -->
+    <string name="contact_hotline_title">Hotline</string>
+    <string name="contact_hotline_number">1900 xxxx</string>
+
+    <string name="contact_email_title">Email</string>
+    <string name="contact_email_address">support@example.com</string>
+
+    <string name="contact_office_title">Văn phòng</string>
+    <string name="contact_office_address">123 Đường ABC, Quận XYZ, TP. Hồ Chí Minh</string>
+    <string name="contact_office_hours">Giờ làm việc: 8:00 - 17:00 (Thứ 2 - Thứ 6)</string>
+
+    <!-- Content Descriptions (for accessibility) -->
+    <string name="cd_avatar">Ảnh đại diện người dùng</string>
+    <string name="cd_app_logo">Logo ứng dụng</string>
+    <string name="cd_profile_icon">Icon thông tin cá nhân</string>
+    <string name="cd_support_icon">Icon chăm sóc khách hàng</string>
+    <string name="cd_phone_icon">Icon điện thoại</string>
+    <string name="cd_email_icon">Icon email</string>
+    <string name="cd_location_icon">Icon vị trí</string>
+
+    <!--Màn hình add job-->
+    <string name="title_job">Tiêu đề công việc</string>
+    <string name="mota_job">Mô tả công việc</string>
+    <string name="muc_luong">Mức lương</string>
+    <string name="dia_diem">Địa điểm làm việc</string>
+    <string name="add_job">Thêm công việc</string>
+
+    <!--Màn hình admin dashboard-->
+    <string name="title_admin">Trang quản trị hệ thống</string>
+    <string name="btn_manage_users">👤 Quản lý người dùng</string>
+    <string name="btn_manage_companies">🏢 Quản lý công ty</string>
+    <string name="btn_manage_jobs">📋 Quản lý tin tuyển dụng</string>
+    <string name="btn_view_reports">📊 Thống kê và báo cáo</string>
+    <string name="btn_chat">💬 Hỗ trợ khách hàng</string>
+    <string name="btn_logout_admin">🚪 Đăng xuất</string>
+
+    <!--Màn hình applicant_list-->
+    <string name="list_ungvien">Danh sách ứng viên</string>
+
+    <!--Màn hình đổi pass-->
+    <string name="pass_old">Mật khẩu cũ</string>
+    <string name="pass_new">Mật khẩu mới</string>
+    <string name="confirm_pass_new">Xác nhận mật khẩu mới</string>
+    <string name="doi_pass">Đổi mật khẩu</string>
+    <string name="doi_pass1">🔐Đổi mật khẩu</string>
+
+    <!--Màn hình chi tiết công ty-->
+    <string name="quay_lai_detailcompany">Quay lại</string>
+    <string name="chi_tiet_congty">Chi tiết công ty</string>
+
+    <!-- Labels -->
+    <string name="label_company_field">Lĩnh vực</string>
+    <string name="label_company_tax">Mã số thuế</string>
+    <string name="label_company_address">Địa chỉ</string>
+    <string name="label_company_phone">Số điện thoại</string>
+    <string name="label_company_email">Email</string>
+    <string name="label_company_description">Giới thiệu</string>
+    <string name="label_company_products">Sản phẩm / Dịch vụ chính</string>
+
+    <!-- Buttons -->
+    <string name="btn_back_to_list">Quay lại</string>
+    <string name="btn_contact_company">Liên hệ công ty</string>
+
+    <!--Màn hình company_list-->
+    <string name="company_list_title">Danh sách công ty</string>
+    <string name="company_list_search_hint">Tìm kiếm công ty (ví dụ: FPT, Viettel...)</string>
+    <string name="company_list_refresh">Làm mới danh sách</string>
+
+    <!-- Filter Chips -->
+    <string name="filter_all">Tất cả</string>
+    <string name="filter_it">Công nghệ</string>
+    <string name="filter_edu">Giáo dục</string>
+    <string name="filter_finance">Tài chính</string>
+    <string name="filter_trade">Thương mại</string>
+
+    <!-- ============================
+     Company Editor Activity
+============================ -->
+
+    <string name="company_form_title">Thông tin công ty</string>
+
+    <string name="company_hint_name">Tên công ty</string>
+    <string name="company_hint_field">Lĩnh vực hoạt động</string>
+    <string name="company_hint_email">Email</string>
+    <string name="company_hint_phone">Số điện thoại</string>
+    <string name="company_hint_address">Địa chỉ</string>
+
+    <string name="company_btn_save">Lưu thông tin</string>
+
+    <!-- Employer Dashboard -->
+    <string name="employer_welcome">Xin chào, Nhà tuyển dụng!</string>
+    <string name="logout">Đăng xuất</string>
+
+    <string name="employer_manage_jobs">📋  Quản lý tin tuyển dụng</string>
+    <string name="employer_view_applicants">👥  Danh sách ứng viên</string>
+    <string name="employer_add_job">➕  Đăng tin tuyển dụng mới</string>
+    <string name="employer_edit_company">🏢  Cập nhật thông tin công ty</string>
+
+    <string name="job_detail_title">Chi tiết công việc</string>
+    <string name="job_detail_apply_now_button">Ứng tuyển ngay</string>
+    <string name="job_detail_description_title">Mô tả công việc</string>
+    <string name="job_detail_requirements_title">Yêu cầu ứng viên</string>
+    <string name="job_detail_benefits_title">Quyền lợi được hưởng</string>
+
+    <string name="job_detail_back_button_desc">Back</string>
+    <string name="job_detail_share_button_desc">Share</string>
+    <string name="job_detail_bookmark_button_desc">Bookmark</string>
+
+    <string name="job_detail_placeholder_job_title">Java Backend Developer (Spring)</string>
+    <string name="job_detail_placeholder_company_name">Công ty Công nghệ ABC</string>
+    <string name="job_detail_placeholder_salary">Lên đến $2500</string>
+    <string name="job_detail_placeholder_location">TP. Hồ Chí Minh</string>
+    <string name="job_detail_placeholder_job_type">Full-time</string>
+
+    <string name="job_detail_placeholder_description_content">- Tham gia phát triển các hệ thống backend sử dụng Java, Spring Boot.
+- Phân tích yêu cầu, thiết kế và triển khai các API.
+- Làm việc với cơ sở dữ liệu (MySQL, PostgreSQL).
+- Tối ưu hóa hiệu năng và bảo trì hệ thống.</string>
+
+    <string name="job_detail_placeholder_requirements_content">- Ít nhất 2 năm kinh nghiệm với Java Core và Spring Boot.
+- Có kinh nghiệm làm việc với RESTful API, Microservices.
+- Hiểu biết về OOP, Design Patterns.
+- Tư duy logic tốt, chủ động trong công việc.</string>
+
+    <string name="job_detail_placeholder_benefits_content">- Mức lương cạnh tranh, thưởng dự án, lương tháng 13.
+- Môi trường làm việc trẻ, năng động.
+- Được cung cấp trang thiết bị làm việc (Macbook...).
+- Bảo hiểm đầy đủ và bảo hiểm sức khỏe cao cấp.</string>
+
+    <string name="job_list_header_title">JobConnect</string>
+
+    <string name="job_list_filter_all">Tất cả</string>
+    <string name="job_list_filter_new">Mới nhất</string>
+    <string name="job_list_filter_remote">Remote</string>
+    <string name="job_list_filter_parttime">Part-time</string>
+    <string name="job_list_filter_senior">Senior</string>
+
+    <string name="job_list_search_hint">Tìm kiếm công việc (ví dụ: Java)</string>
+
+    <string name="job_list_notifications_desc">Thông báo</string>
+
+    <!--Ngôn ngữ-->
+    <string name="language">Ngôn ngữ ứng dụng</string>
+    <string name="vietnamese">Tiếng Việt</string>
+    <string name="english">English</string>
+    <string name="luu_thay_doi">Lưu thay đổi</string>
+
+
+    <string name="login_app_name">Jobconnect</string>
+    <string name="login_welcome_message">Chào mừng bạn quay trở lại</string>
+    <string name="login_button_text">Đăng nhập</string>
+    <string name="login_go_to_register_text">Chưa có tài khoản? Đăng ký ngay</string>
+
+    <string name="login_email_hint">Email</string>
+    <string name="login_password_hint">Mật khẩu</string>
+
+    <string name="login_logo_desc">Logo Jobconnect</string>
+    <string name="quanly_congty">Quản lý công ty</string>
+    <string name="quanly_nguoidung">Quản lý người dùng</string>
+    <string name="ds_tuyendung">Danh sách tin tuyển dụng</string>
+
+
+    <string name="chua_ungtuyen">Bạn chưa ứng tuyển công việc nào!</string>
+    <string name="my_job">Công việc của tôi</string>
+
+    <!--Màn hình profile-->
+    <string name="profile_toggle_theme">Chuyển chế độ sáng/tối</string>
+
+    <string name="profile_default_name">Nguyễn Văn A</string>
+    <string name="profile_default_phone">+84 912 345 678</string>
+
+    <string name="profile_menu_profile">Hồ sơ cá nhân</string>
+    <string name="profile_menu_jobs">Công việc của tôi</string>
+    <string name="profile_menu_saved">Đã lưu</string>
+    <string name="profile_menu_password">Đổi mật khẩu</string>
+    <string name="profile_menu_language">Ngôn ngữ</string>
+    <string name="profile_menu_logout">Đăng xuất</string>
+
+    <!--Register-->
+    <!-- 1. Văn bản tĩnh (Static UI Text) -->
+    <string name="register_title">Tạo Tài Khoản Mới</string>
+    <string name="register_subtitle">Cùng JobConnect tìm kiếm cơ hội của bạn</string>
+    <string name="register_button_text">Đăng ký</string>
+    <string name="register_go_to_login_text">Đã có tài khoản? Đăng nhập</string>
+
+    <!-- 2. Gợi ý (Hints) -->
+    <string name="register_hint_full_name">Họ và tên</string>
+    <string name="register_hint_email">Email</string>
+    <string name="register_hint_password">Mật khẩu</string>
+    <string name="register_hint_confirm_password">Nhập lại mật khẩu</string>
+
+    <string name="stats_title">📊 Thống kê hệ thống</string>
+
+    <string name="stats_total_users">👤 Tổng người dùng: %d</string>
+    <string name="stats_total_companies">🏢 Tổng công ty: %d</string>
+    <string name="stats_total_jobs">📋 Tổng tin tuyển dụng: %d</string>
+
+
+    <string name="save_jobs">Công việc đã lưu</string>
+    <string name="chua_luu_job">Bạn chưa lưu công việc nào!</string>
+
+    <!-- 1. Tiêu đề & Văn bản tĩnh -->
+    <string name="profile_title">Hồ sơ cá nhân</string>
+    <string name="profile_avatar_change">Thay đổi ảnh đại diện</string>
+
+    <!-- 2. Nhãn (Labels / Hints) cho Form -->
+    <string name="label_full_name">Họ và tên</string>
+    <string name="label_email">Email</string>
+    <string name="label_phone">Số điện thoại</string>
+    <string name="label_address">Địa chỉ</string>
+
+    <string name="email_applicant">Email: </string>
+    <string name="sdt_applicant">SDT: </string>
+
+    <string name="tin_nhan_htv">Tin nhắn từ hỗ trợ viên</string>
+    <string name="tin_nhan_user">Tin nhắn từ người dùng</string>
+
+    <string name="ten_job">Tên công việc</string>
+    <string name="ten_company">Tên công ty</string>
+    <string name="ngay_ungtuyen">Ngày ứng tuyển</string>
+    <string name="vi_tri">Vị trí</string>
+
+    <string name="user_card_button_change_role">Phân quyền</string>
+    <string name="user_card_button_delete">Xóa</string>
+
+    <string name="user_card_placeholder_name">Tên người dùng</string>
+    <string name="user_card_placeholder_email">Email: example@gmail.com</string>
+    <string name="user_card_placeholder_role">Vai trò: Employer</string>
+
+    <!--Màn edit company-->
+    <string name="edit_company">Chỉnh sửa thông tin công ty</string>
+    <string name="company_name">Tên công ty</string>
+    <string name="company_field">Lĩnh vực hoạt động</string>
+    <string name="company_email">Email</string>
+    <string name="company_phone">Số điện thoại</string>
+    <string name="company_address">Địa chỉ</string>
+    <string name="save_changes">Lưu thay đổi</string>
+
+    <string name="detail_name_label">Tên ứng viên</string>
+    <string name="detail_email_label">Email: abc@gmail.com</string>
+    <string name="detail_phone_label">SĐT: 0123456789</string>
+    <string name="btn_send_email1">Gửi Email phản hồi</string>
+
+    <string name="contact_title">Liên hệ công ty</string>
+    <string name="contact_phone_label">SĐT: 0123456789</string>
+    <string name="btn_call_now">Gọi ngay</string>
+    <string name="btn_zalo">Nhắn Zalo</string>
+
+    <string name="company_detail_header">Chi tiết công ty</string>
+    <string name="company_name_placeholder">Tên công ty</string>
+    <string name="company_field_placeholder">Lĩnh vực: ...</string>
+    <string name="company_tax_placeholder">Mã số thuế: ...</string>
+    <string name="company_address_placeholder">Địa chỉ: ...</string>
+    <string name="company_phone_placeholder">SĐT: ...</string>
+    <string name="company_email_placeholder">Email: ...</string>
+
+    <string name="company_description_label">Mô tả:</string>
+    <string name="company_description_placeholder">Mô tả công ty...</string>
+
+    <string name="company_products_label">Sản phẩm / Dịch vụ:</string>
+    <string name="company_products_placeholder">Danh sách sản phẩm...</string>
+
+    <string name="company_jobs_title">Công việc đang tuyển</string>
+    <string name="btn_contact">Liên hệ</string>
+
+    <string name="company_detail_title">Chi tiết công ty</string>
+    <string name="company_name_label">Tên công ty</string>
+    <string name="company_field_label">Lĩnh vực:</string>
+    <string name="company_tax_label">Mã số thuế:</string>
+    <string name="company_address_label">Địa chỉ:</string>
+    <string name="company_phone_label">Điện thoại:</string>
+    <string name="company_email_label">Email:</string>
+    <string name="company_description_label1">Giới thiệu:</string>
+    <string name="company_products_label1">Sản phẩm:</string>
+
+    <string name="employer_edit_company_title">Chỉnh sửa thông tin công ty</string>
+    <string name="employer_pick_logo">Chọn ảnh đại diện</string>
+
+    <string name="hint_company_name">Tên công ty</string>
+    <string name="hint_company_field">Lĩnh vực hoạt động</string>
+    <string name="hint_company_tax">Mã số thuế</string>
+    <string name="hint_company_email">Email liên hệ</string>
+    <string name="hint_company_phone">Số điện thoại</string>
+    <string name="hint_company_address">Địa chỉ công ty</string>
+    <string name="hint_company_description">Mô tả công ty</string>
+    <string name="hint_company_products">Sản phẩm / Dịch vụ chính</string>
+
+    <string name="btn_save_changes">Lưu thay đổi</string>
+
+    <string name="edit_company_title">Chỉnh sửa thông tin công ty</string>
+    <string name="pick_logo">Chọn ảnh đại diện</string>
+
+    <string name="edit_job_title">Chỉnh sửa tin tuyển dụng</string>
+
+    <string name="hint_job_title">Tiêu đề công việc</string>
+    <string name="hint_job_salary">Mức lương (vd: 10 - 20 triệu)</string>
+    <string name="hint_job_location">Địa điểm làm việc</string>
+    <string name="hint_job_type">Loại công việc (Full-time, Part-time, Remote)</string>
+    <string name="hint_job_description">Mô tả công việc</string>
+    <string name="hint_job_requirement">Yêu cầu ứng viên</string>
+    <string name="hint_job_benefits">Quyền lợi (benefits)</string>
+    <string name="hint_job_hr_phone">Số điện thoại HR</string>
+
+    <string name="btn_update_job">Cập nhật</string>
+    <string name="hint_password">Mật khẩu</string>
+    <string name="hint_confirm_password">Nhập lại mật khẩu</string>
+
+    <string name="register_role_label">Bạn đăng ký với vai trò:</string>
+    <string name="role_user">Ứng viên</string>
+    <string name="role_employer">Nhà tuyển dụng</string>
+
+    <string name="btn_register">Đăng ký</string>
+
+    <string name="login_link">Đã có tài khoản? Đăng nhập</string>
+
+    <string name="filter_advanced">Bộ lọc nâng cao</string>
+    <string name="filter_location">Khu vực</string>
+    <string name="filter_salary">Mức lương</string>
+    <string name="filter_level">Vị trí</string>
+    <string name="filter_employment">Hình thức làm việc</string>
+
+    <string name="btn_apply">Áp dụng</string>
+
+    <string name="applicant_name_placeholder">Nguyễn Văn A</string>
+    <string name="applicant_email_placeholder">email@example.com</string>
+    <string name="applicant_phone_placeholder">0123456789</string>
+    <string name="applicant_position_placeholder">Ứng tuyển vị trí Front-end</string>
+    <string name="linhvuc_admin">Lĩnh vực</string>
+
+    <string name="choose_email_app">Chọn ứng dụng email</string>
+    <string name="email_subject_support">Yêu cầu hỗ trợ JobConnect</string>
+    <string name="error_no_email_app">Không tìm thấy ứng dụng email!</string>
+
+    <!-- Profile - not logged in state -->
+    <string name="profile_not_logged_in">Chưa đăng nhập</string>
+    <string name="profile_tap_to_login">Nhấn để đăng nhập</string>
+
+    <!-- Login / Logout labels & messages -->
+    <string name="label_login">Đăng nhập</string>
+    <string name="label_logout">Đăng xuất</string>
+    <string name="logout_success">Đã đăng xuất!</string>
+
+    <string name="nav_jobs">Việc làm</string>
+    <string name="nav_company">Công ty</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_profile">Cá nhân</string>
+
+    <string name="admin_chat">Danh sách khách hàng đang chat</string>
+
+    <string name="error_user_data">Lỗi dữ liệu người dùng!</string>
+    <string name="error_user_not_found">Không tìm thấy ứng viên!</string>
+    <string name="error_no_email">Ứng viên không có email!</string>
+
+    <string name="email_subject_candidate_reply">Phản hồi về việc ứng tuyển của bạn</string>
+
+    <string name="email_body_candidate">
+Xin chào %1$s,
+
+Chúng tôi đã nhận được hồ sơ ứng tuyển của bạn.
+Nhà tuyển dụng sẽ liên hệ lại với bạn khi có thông tin mới.
+
+Trân trọng.
+</string>
+
+    <string name="error_no_company_id">Không tìm thấy Company ID!</string>
+    <string name="error_company_no_jobs">Công ty chưa đăng job nào!</string>
+    <string name="error_no_applicants">Chưa có ứng viên nào!</string>
+
+    <string name="error_not_logged_in">Bạn chưa đăng nhập!</string>
+    <string name="error_fill_all_fields">Vui lòng nhập đầy đủ thông tin!</string>
+    <string name="error_user_not_found1">Không tìm thấy tài khoản!</string>
+    <string name="error_wrong_old_password">Mật khẩu cũ không đúng!</string>
+    <string name="error_new_equals_old">Mật khẩu mới không được giống mật khẩu cũ!</string>
+    <string name="error_confirm_not_match">Xác nhận mật khẩu không khớp!</string>
+
+    <string name="success_password_changed">Đổi mật khẩu thành công!</string>
+
+    <string name="contact_title_prefix">Liên hệ</string>
+    <string name="contact_phone_prefix">SĐT:</string>
+
+    <string name="error_no_phone">Không có số điện thoại!</string>
+    <string name="error_open_dial">Không mở được ứng dụng gọi điện!</string>
+    <string name="error_open_zalo">Không mở được Zalo!</string>
+
+    <string name="msg_refresh_done">Đã làm mới danh sách!</string>
+    <string name="msg_company_deleted">Đã xóa công ty: %s</string>
+    <string name="msg_company_not_found">Không tìm thấy Company ID!</string>
+
+    <string name="filter_field_it">Công nghệ</string>
+    <string name="filter_field_edu">Giáo dục</string>
+    <string name="filter_field_finance">Tài chính</string>
+    <string name="filter_field_trade">Thương mại</string>
+
+    <string name="error_company_not_found">Không tìm thấy dữ liệu công ty!</string>
+    <string name="success_company_saved">Đã lưu thông tin công ty!</string>
+
+    <string name="error_company_id_not_found">Không tìm thấy ID công ty!</string>
+    <string name="error_company_data_not_found">Không tìm thấy dữ liệu công ty!</string>
+    <string name="error_empty_name_field">Không bỏ trống tên hoặc lĩnh vực!</string>
+    <string name="success_company_updated">Cập nhật thành công!</string>
+
+    <string name="error_job_not_found">Không tìm thấy tin tuyển dụng!</string>
+    <string name="error_job_not_exist">Tin tuyển dụng không tồn tại!</string>
+    <string name="error_job_title_required">Tiêu đề không được để trống!</string>
+    <string name="success_job_updated">Cập nhật thành công!</string>
+
+    <string name="error_load_job">Không thể tải dữ liệu công việc!</string>
+    <string name="error_role_cannot_apply">Tài khoản này không được ứng tuyển!</string>
+    <string name="error_already_applied">Bạn đã ứng tuyển công việc này rồi!</string>
+    <string name="apply_open_email">Đang mở ứng dụng Email...</string>
+    <string name="apply_email_subject">Ứng tuyển vị trí: %1$s tại %2$s</string>
+    <string name="apply_email_body">
+Xin chào bộ phận HR,\n\nTôi muốn ứng tuyển vào vị trí: %1$s.\nTôi sẽ gửi CV kèm theo email này.\n\nTrân trọng.
+</string>
+    <string name="apply_send_email_with">Gửi email bằng</string>
+
+    <!-- JobListActivity -->
+    <string name="filter_hanoi">Hà Nội</string>
+    <string name="filter_hcm">Hồ Chí Minh</string>
+    <string name="filter_danang">Đà Nẵng</string>
+    <string name="filter_cantho">Cần Thơ</string>
+
+    <string name="filter_salary_1">10 - 15 triệu</string>
+    <string name="filter_salary_2">15 - 20 triệu</string>
+    <string name="filter_salary_3">20 - 30 triệu</string>
+    <string name="filter_salary_4">Trên 30 triệu</string>
+
+    <string name="filter_level_intern">Intern</string>
+    <string name="filter_level_fresher">Fresher</string>
+    <string name="filter_level_junior">Junior</string>
+    <string name="filter_level_senior">Senior</string>
+
+    <string name="filter_emp_full">Full-time</string>
+    <string name="filter_emp_part">Part-time</string>
+    <string name="filter_emp_remote">Remote</string>
+    <string name="filter_emp_hybrid">Hybrid</string>
+
+    <string name="filter_apply">Áp dụng</string>
+
+    <string name="login_error_empty">Vui lòng nhập đầy đủ thông tin!</string>
+    <string name="login_error_wrong">Sai email hoặc mật khẩu!</string>
+    <string name="login_success">Đăng nhập thành công!</string>
+
+    <string name="company_deleted">Đã xóa công ty: %1$s</string>
+    <string name="manage_company_error">Lỗi khi tải danh sách công ty!</string>
+
+    <string name="error_no_company">Lỗi: Không tìm thấy Company ID!</string>
+    <string name="job_deleted">Đã xóa công việc</string>
+    <string name="user_deleted">Đã xóa người dùng: %1$s</string>
+    <string name="login_required_myjobs">Vui lòng đăng nhập để xem công việc của bạn!</string>
+    <string name="empty_jobs_message">Bạn chưa ứng tuyển công việc nào.</string>
+    <string name="error_fill_all">Vui lòng nhập đầy đủ thông tin!</string>
+    <string name="error_password_not_match">Mật khẩu không khớp!</string>
+    <string name="error_email_exists">Email đã tồn tại!</string>
+    <string name="register_success">Đăng ký thành công!</string>
+    <string name="title_user_profile">Hồ sơ cá nhân</string>
+
+    <string name="error_invalid_email">Email không hợp lệ</string>
+    <string name="error_invalid_phone">Số điện thoại không hợp lệ</string>
+    <string name="error_enter_name">Vui lòng nhập họ tên</string>
+
+    <string name="choose_avatar">Chọn ảnh đại diện</string>
+    <string name="error_load_image">Không thể tải ảnh</string>
+
+    <string name="update_success">Cập nhật thành công!</string>
+    <string name="error_user_not_found2">Lỗi người dùng!</string>
+    <string name="lienhe2">Liên hệ với chúng tôi</string>
+
+    <!-- TITLES -->
+    <string name="edit_job_title1">Chỉnh sửa tin tuyển dụng</string>
+    <string name="edit_job_basic_info1">Thông tin cơ bản</string>
+    <string name="edit_job_description_title1">Mô tả công việc</string>
+    <string name="edit_job_requirement_title1">Yêu cầu ứng viên</string>
+    <string name="edit_job_benefits_title1">Phúc lợi</string>
+    <string name="edit_job_hr_phone_title1">Số điện thoại HR</string>
+    <string name="edit_job_tags_title1">Tags kỹ năng (tối đa 3)</string>
+
+    <!-- HINTS -->
+    <string name="hint_job_title1">Tiêu đề công việc</string>
+    <string name="hint_job_salary1">Mức lương</string>
+    <string name="hint_job_location1">Địa điểm</string>
+    <string name="hint_job_type1">Loại hình công việc (Full-time, Part-time…)</string>
+
+    <string name="hint_job_tags1">Nhập tags, ví dụ: Java, Spring, Backend</string>
+
+    <string name="hint_job_description1">Mô tả công việc</string>
+    <string name="hint_job_requirement1">Yêu cầu ứng viên</string>
+    <string name="hint_job_benefits1">Phúc lợi</string>
+
+    <string name="hint_job_hr_phone1">Ví dụ: 0901234567</string>
+
+    <!-- BUTTON -->
+    <string name="btn_update_job1">Cập nhật công việc</string>
+
+    <!-- ERROR & SUCCESS -->
+    <string name="error_job_title_required1">Tiêu đề không được để trống!</string>
+    <string name="success_job_updated1">Cập nhật công việc thành công!</string>
+    <string name="error_job_not_found1">Không tìm thấy job!</string>
+    <string name="error_job_not_exist1">Job không tồn tại!</string>
+
+    <string name="add_job_title2">Thêm công việc mới</string>
+    <string name="hint_job_title2">Tiêu đề công việc</string>
+    <string name="hint_job_description2">Mô tả công việc</string>
+    <string name="hint_job_salary2">Mức lương</string>
+    <string name="hint_job_location2">Địa điểm làm việc</string>
+    <string name="hint_job_type2">Loại công việc (Full-time / Part-time / Remote)</string>
+    <string name="hint_job_requirement2">Yêu cầu công việc</string>
+    <string name="hint_job_benefits2">Phúc lợi</string>
+    <string name="btn_add_job2">Thêm công việc</string>
+
+    <!-- ========================= -->
+    <!--  JOB DETAIL – SHARE / APPLY -->
+    <!-- ========================= -->
+
+    <string name="share_with">Chia sẻ bằng</string>
+    <string name="share_via_text_footer">Xem thêm chi tiết công việc trong ứng dụng JobConnect.</string>
+
+
+    <!-- Bookmark -->
+    <string name="bookmark_saved">Đã lưu công việc</string>
+    <string name="bookmark_removed">Đã bỏ lưu công việc</string>
+
+    <!-- Login -->
+    <string name="login_required_save_job">Bạn cần đăng nhập để lưu công việc!</string>
+    <string name="login_required_apply">Bạn cần đăng nhập để ứng tuyển!</string>
+
+    <string name="add_job_title">Thêm công việc mới</string>
+    <string name="btn_add_job">Thêm công việc</string>
+
+    <string name="profile_menu_personal">Hồ sơ cá nhân</string>
+    <string name="profile_menu_applied">Công việc đã ứng tuyển</string>
+    <string name="profile_menu_saved_company">Công ty đã lưu</string>
+
+    <string name="profile_image_permission_request">Ứng dụng cần quyền truy cập ảnh để thay đổi avatar</string>
+    <string name="profile_avatar_upload_success">Cập nhật ảnh đại diện thành công</string>
+    <string name="profile_avatar_upload_failed">Cập nhật ảnh đại diện thất bại</string>
+    <string name="error_need_login_for_action">Bạn phải đăng nhập để thực hiện thao tác này</string>
+
+
+    <string name="hint_job_tags">Tags (VD: Java, Senior, Remote) – để trống cũng được</string>
+    <string name="error_title_required">Vui lòng nhập tiêu đề công việc</string>
+    <string name="error_description_required">Vui lòng nhập mô tả công việc</string>
+
+        <!-- SUCCESS -->
+    <string name="success_add_job">Đã thêm công việc mới!</string>
+    <string name="error_weak_password">Mật khẩu quá yếu (tối thiểu 6 ký tự, có số và chữ hoa)</string>
+
+    <string name="btn_accept_application">Chấp nhận ứng tuyển</string>
+    <string name="btn_reject_application">Từ chối ứng tuyển</string>
+
+    <!-- Notifications -->
+    <string name="notify_title_accept">Hồ sơ được chấp nhận</string>
+    <string name="notify_text_accept">Chúc mừng! Bạn đã được duyệt vào vị trí %1$s</string>
+
+    <string name="notify_title_reject">Hồ sơ bị từ chối</string>
+    <string name="notify_text_reject">Rất tiếc, bạn chưa phù hợp cho vị trí %1$s</string>
+
+    <!-- Toast -->
+    <string name="toast_accept_done">Đã gửi thông báo chấp nhận</string>
+    <string name="toast_reject_done">Đã gửi thông báo từ chối</string>
+    <string name="accept_success">Đã chấp nhận ứng viên thành công.</string>
+    <string name="reject_success">Đã từ chối ứng viên.</string>
+
+</resources>

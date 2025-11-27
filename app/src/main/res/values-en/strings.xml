@@ -1,0 +1,633 @@
+<resources>
+    <string name="app_name">JobConnect</string>
+
+    <!-- Main Activity -->
+    <string name="main_welcome">Welcome to the App</string>
+    <string name="main_subtitle">Manage information and provide customer support</string>
+    <string name="main_version">Version 1.0</string>
+
+    <!-- Menu Items -->
+    <string name="menu_user_profile">Profile</string>
+    <string name="menu_user_profile_desc">Update your personal information</string>
+    <string name="menu_customer_support">Customer Support</string>
+    <string name="menu_customer_support_desc">24/7 Support, Chat, FAQ</string>
+    <string name="menu_button_enter">Enter</string>
+
+    <!-- Form Hints -->
+    <string name="hint_full_name">Enter full name</string>
+    <string name="hint_email">example@email.com</string>
+    <string name="hint_phone">0123456789</string>
+    <string name="hint_address">Enter your address</string>
+    <string name="hint_message">Type your message...</string>
+
+    <!-- Buttons -->
+    <string name="btn_save">Save changes</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_send">Send</string>
+    <string name="btn_call">Call now</string>
+    <string name="btn_send_email">Send email</string>
+
+    <!-- Validation Messages -->
+    <string name="error_name_required">Please enter your name</string>
+    <string name="error_email_invalid">Invalid email address</string>
+    <string name="error_phone_invalid">Invalid phone number</string>
+    <string name="error_message_empty">Please enter your message</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_updated">Profile updated successfully!</string>
+    <string name="success_message_sent">Message sent successfully! We will respond soon.</string>
+
+    <!-- Customer Support Activity -->
+    <string name="support_title">Customer Support</string>
+    <string name="support_subtitle">We are always here to assist you 24/7</string>
+
+    <!-- Tabs -->
+    <string name="tab_chat">Chat</string>
+    <string name="tab_faq">FAQ</string>
+    <string name="tab_contact">Contact</string>
+
+    <!-- Chat Section -->
+    <string name="chat_greeting">Hello! How can I assist you today?</string>
+
+    <!-- FAQ Section -->
+    <string name="faq_question_1">How do I place an order?</string>
+    <string name="faq_answer_1">You can place an order through the app by choosing a product, adding it to your cart, and completing the checkout.</string>
+
+    <string name="faq_question_2">How long is the delivery time?</string>
+    <string name="faq_answer_2">Delivery usually takes 2–3 business days for urban areas and 3–5 days for suburban areas.</string>
+
+    <string name="faq_question_3">What is the return policy?</string>
+    <string name="faq_answer_3">You may return products within 7 days if they remain unused and in original condition.</string>
+
+    <string name="faq_question_4">Which payment methods are supported?</string>
+    <string name="faq_answer_4">We support COD, bank transfer, e-wallets (Momo, ZaloPay), and credit cards.</string>
+
+    <string name="faq_question_5">How do I track my order?</string>
+    <string name="faq_answer_5">You can track your order in the “My Orders” section. Status updates are provided in real time.</string>
+
+    <!-- Contact Section -->
+    <string name="contact_hotline_title">Hotline</string>
+    <string name="contact_hotline_number">1900 xxxx</string>
+
+    <string name="contact_email_title">Email</string>
+    <string name="contact_email_address">support@example.com</string>
+
+    <string name="contact_office_title">Office</string>
+    <string name="contact_office_address">123 ABC Street, XYZ District, Ho Chi Minh City</string>
+    <string name="contact_office_hours">Working hours: 8:00 - 17:00 (Mon - Fri)</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_avatar">User avatar</string>
+    <string name="cd_app_logo">App logo</string>
+    <string name="cd_profile_icon">Profile icon</string>
+    <string name="cd_support_icon">Support icon</string>
+    <string name="cd_phone_icon">Phone icon</string>
+    <string name="cd_email_icon">Email icon</string>
+    <string name="cd_location_icon">Location icon</string>
+
+    <!-- Add Job Screen -->
+    <string name="title_job">Job title</string>
+    <string name="mota_job">Job description</string>
+    <string name="muc_luong">Salary</string>
+    <string name="dia_diem">Work location</string>
+    <string name="add_job">Add job</string>
+
+    <!-- Admin Dashboard -->
+    <string name="title_admin">Admin Dashboard</string>
+    <string name="btn_manage_users">👤 Manage Users</string>
+    <string name="btn_manage_companies">🏢 Manage Companies</string>
+    <string name="btn_manage_jobs">📋 Manage Job Posts</string>
+    <string name="btn_view_reports">📊 Reports and Analytics</string>
+    <string name="btn_chat">💬 Customer Support</string>
+    <string name="btn_logout_admin">🚪 Logout</string>
+
+    <string name="list_ungvien">Applicant List</string>
+
+    <!-- Change Password -->
+    <string name="pass_old">Current password</string>
+    <string name="pass_new">New password</string>
+    <string name="confirm_pass_new">Confirm new password</string>
+    <string name="doi_pass">Change password</string>
+    <string name="doi_pass1">🔐Change password</string>
+
+    <!-- Company Detail -->
+    <string name="quay_lai_detailcompany">Back</string>
+    <string name="chi_tiet_congty">Company Details</string>
+
+    <!-- Labels -->
+    <string name="label_company_field">Field</string>
+    <string name="label_company_tax">Tax ID</string>
+    <string name="label_company_address">Address</string>
+    <string name="label_company_phone">Phone</string>
+    <string name="label_company_email">Email</string>
+    <string name="label_company_description">Introduction</string>
+    <string name="label_company_products">Products / Services</string>
+
+    <!-- Buttons -->
+    <string name="btn_back_to_list">Back</string>
+    <string name="btn_contact_company">Contact company</string>
+
+    <!-- Company List -->
+    <string name="company_list_title">Company List</string>
+    <string name="company_list_search_hint">Search companies (e.g., FPT, Viettel...)</string>
+    <string name="company_list_refresh">Refresh list</string>
+
+    <!-- Filter Chips -->
+    <string name="filter_all">All</string>
+    <string name="filter_it">Technology</string>
+    <string name="filter_edu">Education</string>
+    <string name="filter_finance">Finance</string>
+    <string name="filter_trade">Commerce</string>
+
+    <!-- Company Editor -->
+    <string name="company_form_title">Company Information</string>
+
+    <string name="company_hint_name">Company name</string>
+    <string name="company_hint_field">Business field</string>
+    <string name="company_hint_email">Email</string>
+    <string name="company_hint_phone">Phone number</string>
+    <string name="company_hint_address">Address</string>
+
+    <string name="company_btn_save">Save information</string>
+
+    <!-- Employer Dashboard -->
+    <string name="employer_welcome">Welcome, Employer!</string>
+    <string name="logout">Logout</string>
+
+    <string name="employer_manage_jobs">📋 Manage Job Posts</string>
+    <string name="employer_view_applicants">👥 View Applicants</string>
+    <string name="employer_add_job">➕ Post New Job</string>
+    <string name="employer_edit_company">🏢 Edit Company Information</string>
+
+    <!-- Job Detail -->
+    <string name="job_detail_title">Job Details</string>
+    <string name="job_detail_apply_now_button">Apply now</string>
+    <string name="job_detail_description_title">Job Description</string>
+    <string name="job_detail_requirements_title">Requirements</string>
+    <string name="job_detail_benefits_title">Benefits</string>
+
+    <string name="job_detail_back_button_desc">Back</string>
+    <string name="job_detail_share_button_desc">Share</string>
+    <string name="job_detail_bookmark_button_desc">Bookmark</string>
+
+    <string name="job_detail_placeholder_job_title">Java Backend Developer (Spring)</string>
+    <string name="job_detail_placeholder_company_name">ABC Technology Company</string>
+    <string name="job_detail_placeholder_salary">Up to $2500</string>
+    <string name="job_detail_placeholder_location">Ho Chi Minh City</string>
+    <string name="job_detail_placeholder_job_type">Full-time</string>
+
+    <string name="job_detail_placeholder_description_content">- Develop backend systems using Java and Spring Boot.
+- Analyze requirements, design, and implement APIs.
+- Work with databases (MySQL, PostgreSQL).
+- Optimize system performance and maintain stability.</string>
+
+    <string name="job_detail_placeholder_requirements_content">- At least 2 years of experience in Java Core and Spring Boot.
+- Experience with RESTful API and Microservices.
+- Good understanding of OOP and Design Patterns.
+- Strong analytical and problem-solving skills.</string>
+
+    <string name="job_detail_placeholder_benefits_content">- Competitive salary, project bonuses, 13th-month salary.
+- Young and dynamic working environment.
+- Provided working equipment (MacBook...).
+- Full insurance and premium health coverage.</string>
+
+    <!-- Job List -->
+    <string name="job_list_header_title">JobConnect</string>
+
+    <string name="job_list_filter_all">All</string>
+    <string name="job_list_filter_new">Newest</string>
+    <string name="job_list_filter_remote">Remote</string>
+    <string name="job_list_filter_parttime">Part-time</string>
+    <string name="job_list_filter_senior">Senior</string>
+
+    <string name="job_list_search_hint">Search jobs (e.g., Java)</string>
+
+    <string name="job_list_notifications_desc">Notifications</string>
+
+    <!-- Language -->
+    <string name="language">App Language</string>
+    <string name="vietnamese">Vietnamese</string>
+    <string name="english">English</string>
+    <string name="luu_thay_doi">Save changes</string>
+
+    <!-- Login -->
+    <string name="login_app_name">JobConnect</string>
+    <string name="login_welcome_message">Welcome back</string>
+    <string name="login_button_text">Login</string>
+    <string name="login_go_to_register_text">Do not have an account? Register now</string>
+
+    <string name="login_email_hint">Email</string>
+    <string name="login_password_hint">Password</string>
+
+    <string name="login_logo_desc">JobConnect logo</string>
+    <string name="quanly_congty">Manage companies</string>
+    <string name="quanly_nguoidung">Manage users</string>
+    <string name="ds_tuyendung">Job posts list</string>
+
+    <!-- Profile Section -->
+    <string name="chua_ungtuyen">You have not applied for any job yet!</string>
+    <string name="my_job">My Jobs</string>
+
+    <string name="profile_toggle_theme">Toggle light/dark mode</string>
+
+    <string name="profile_default_name">John Doe</string>
+    <string name="profile_default_phone">+84 912 345 678</string>
+
+    <string name="profile_menu_profile">Profile</string>
+    <string name="profile_menu_jobs">My Jobs</string>
+    <string name="profile_menu_saved">Saved</string>
+    <string name="profile_menu_password">Change Password</string>
+    <string name="profile_menu_language">Language</string>
+    <string name="profile_menu_logout">Logout</string>
+
+    <!-- Register -->
+    <string name="register_title">Create New Account</string>
+    <string name="register_subtitle">Let JobConnect help you find your opportunity</string>
+    <string name="register_button_text">Register</string>
+    <string name="register_go_to_login_text">Already have an account? Login</string>
+
+    <string name="register_hint_full_name">Full name</string>
+    <string name="register_hint_email">Email</string>
+    <string name="register_hint_password">Password</string>
+    <string name="register_hint_confirm_password">Confirm password</string>
+
+    <!-- Statistics -->
+    <string name="stats_title">📊 System Statistics</string>
+
+    <string name="stats_total_users">👤 Total users: %d</string>
+    <string name="stats_total_companies">🏢 Total companies: %d</string>
+    <string name="stats_total_jobs">📋 Total job posts: %d</string>
+
+    <!-- Saved jobs -->
+    <string name="save_jobs">Saved jobs</string>
+    <string name="chua_luu_job">You have not saved any jobs yet!</string>
+
+    <!-- Profile Labels -->
+    <string name="profile_title">User Profile</string>
+    <string name="profile_avatar_change">Change profile picture</string>
+
+    <string name="label_full_name">Full Name</string>
+    <string name="label_email">Email</string>
+    <string name="label_phone">Phone number</string>
+    <string name="label_address">Address</string>
+
+    <string name="email_applicant">Email: </string>
+    <string name="sdt_applicant">Phone: </string>
+
+    <string name="tin_nhan_htv">Support Staff Message</string>
+    <string name="tin_nhan_user">User Message</string>
+
+    <string name="ten_job">Job Title</string>
+    <string name="ten_company">Company Name</string>
+    <string name="ngay_ungtuyen">Apply Date</string>
+    <string name="vi_tri">Position</string>
+
+    <string name="user_card_button_change_role">Change Role</string>
+    <string name="user_card_button_delete">Delete</string>
+
+    <string name="user_card_placeholder_name">User Name</string>
+    <string name="user_card_placeholder_email">Email: example@gmail.com</string>
+    <string name="user_card_placeholder_role">Role: Employer</string>
+
+    <!-- Edit Company -->
+    <string name="edit_company">Edit Company Information</string>
+    <string name="company_name">Company Name</string>
+    <string name="company_field">Business Field</string>
+    <string name="company_email">Email</string>
+    <string name="company_phone">Phone Number</string>
+    <string name="company_address">Address</string>
+    <string name="save_changes">Save Changes</string>
+
+    <!-- Applicant Detail -->
+    <string name="detail_name_label">Applicant Name</string>
+    <string name="detail_email_label">Email: abc@gmail.com</string>
+    <string name="detail_phone_label">Phone: 0123456789</string>
+    <string name="btn_send_email1">SEND FEEDBACK EMAIL</string>
+
+    <string name="contact_title">Company Contact</string>
+    <string name="contact_phone_label">Phone: 0123456789</string>
+    <string name="btn_call_now">Call Now</string>
+    <string name="btn_zalo">Chat via Zalo</string>
+
+    <string name="company_detail_header">Company Details</string>
+    <string name="company_name_placeholder">Company Name</string>
+    <string name="company_field_placeholder">Field: ...</string>
+    <string name="company_tax_placeholder">Tax ID: ...</string>
+    <string name="company_address_placeholder">Address: ...</string>
+    <string name="company_phone_placeholder">Phone: ...</string>
+    <string name="company_email_placeholder">Email: ...</string>
+
+    <string name="company_description_label">Description:</string>
+    <string name="company_description_placeholder">Company description...</string>
+
+    <string name="company_products_label">Products / Services:</string>
+    <string name="company_products_placeholder">List of products...</string>
+
+    <string name="company_jobs_title">Open Positions</string>
+    <string name="btn_contact">Contact</string>
+
+    <!-- Company Detail Labels -->
+    <string name="company_detail_title">Company Details</string>
+    <string name="company_name_label">Company Name</string>
+    <string name="company_field_label">Field:</string>
+    <string name="company_tax_label">Tax ID:</string>
+    <string name="company_address_label">Address:</string>
+    <string name="company_phone_label">Phone:</string>
+    <string name="company_email_label">Email:</string>
+    <string name="company_description_label1">Introduction:</string>
+    <string name="company_products_label1">Products:</string>
+
+    <string name="employer_edit_company_title">Edit Company Information</string>
+    <string name="employer_pick_logo">Select Company Logo</string>
+
+    <string name="hint_company_name">Company Name</string>
+    <string name="hint_company_field">Business Field</string>
+    <string name="hint_company_tax">Tax ID</string>
+    <string name="hint_company_email">Contact Email</string>
+    <string name="hint_company_phone">Phone Number</string>
+    <string name="hint_company_address">Company Address</string>
+    <string name="hint_company_description">Company Description</string>
+    <string name="hint_company_products">Main Products / Services</string>
+
+    <string name="btn_save_changes">Save Changes</string>
+
+    <string name="edit_company_title">Edit Company Information</string>
+    <string name="pick_logo">Choose Profile Image</string>
+
+    <!-- Edit Job -->
+    <string name="edit_job_title">Edit Job Posting</string>
+
+    <string name="hint_job_title">Job title</string>
+    <string name="hint_job_salary">Salary (e.g., 10 - 20 million)</string>
+    <string name="hint_job_location">Work location</string>
+    <string name="hint_job_type">Job type (Full-time, Part-time, Remote)</string>
+    <string name="hint_job_description">Job description</string>
+    <string name="hint_job_requirement">Applicant requirements</string>
+    <string name="hint_job_benefits">Benefits</string>
+    <string name="hint_job_hr_phone">HR phone number</string>
+
+    <string name="btn_update_job">Update</string>
+
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm password</string>
+
+    <!-- Register Roles -->
+    <string name="register_role_label">Register as:</string>
+    <string name="role_user">Candidate</string>
+    <string name="role_employer">Employer</string>
+
+    <string name="btn_register">Register</string>
+
+    <string name="login_link">Already have an account? Login</string>
+
+    <!-- Filters -->
+    <string name="filter_advanced">Advanced Filters</string>
+    <string name="filter_location">Location</string>
+    <string name="filter_salary">Salary</string>
+    <string name="filter_level">Position</string>
+    <string name="filter_employment">Employment Type</string>
+
+    <string name="btn_apply">Apply</string>
+
+    <!-- Applicant Card -->
+    <string name="applicant_name_placeholder">John Doe</string>
+    <string name="applicant_email_placeholder">email@example.com</string>
+    <string name="applicant_phone_placeholder">0123456789</string>
+    <string name="applicant_position_placeholder">Applying for Front-end position</string>
+
+    <string name="linhvuc_admin">Field</string>
+
+    <string name="choose_email_app">Choose an email application</string>
+    <string name="email_subject_support">JobConnect Support Request</string>
+    <string name="error_no_email_app">No email application found!</string>
+
+    <!-- Profile - not logged in state -->
+    <string name="profile_not_logged_in">Not logged in</string>
+    <string name="profile_tap_to_login">Tap to login</string>
+
+    <!-- Login / Logout labels & messages -->
+    <string name="label_login">Login</string>
+    <string name="label_logout">Logout</string>
+    <string name="logout_success">Logged out successfully!</string>
+
+
+    <string name="nav_jobs">Jobs</string>
+    <string name="nav_company">Companies</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="admin_chat">Customers currently chatting</string>
+
+    <string name="error_user_data">User data error!</string>
+    <string name="error_user_not_found">Applicant not found!</string>
+    <string name="error_no_email">The applicant has no email!</string>
+
+    <string name="email_subject_candidate_reply">Your Job Application Response</string>
+
+    <string name="email_body_candidate">
+Hello %1$s,
+
+We have received your job application.
+The employer will contact you once there is an update.
+
+Best regards.
+</string>
+
+    <string name="error_no_company_id">Company ID not found!</string>
+    <string name="error_company_no_jobs">This company has not posted any jobs!</string>
+    <string name="error_no_applicants">There are no applicants!</string>
+
+    <string name="error_not_logged_in">You are not logged in!</string>
+    <string name="error_fill_all_fields">Please fill in all fields!</string>
+    <string name="error_user_not_found1">Account not found!</string>
+    <string name="error_wrong_old_password">Incorrect old password!</string>
+    <string name="error_new_equals_old">New password must not be the same as the old one!</string>
+    <string name="error_confirm_not_match">Password confirmation does not match!</string>
+
+    <string name="success_password_changed">Password changed successfully!</string>
+
+    <string name="contact_title_prefix">Contact</string>
+    <string name="contact_phone_prefix">Phone:</string>
+
+    <string name="error_no_phone">No phone number available!</string>
+    <string name="error_open_dial">Unable to open dial app!</string>
+    <string name="error_open_zalo">Unable to open Zalo!</string>
+
+    <string name="msg_refresh_done">List refreshed!</string>
+    <string name="msg_company_deleted">Company deleted: %s</string>
+    <string name="msg_company_not_found">Company ID not found!</string>
+
+    <string name="filter_field_it">Technology</string>
+    <string name="filter_field_edu">Education</string>
+    <string name="filter_field_finance">Finance</string>
+    <string name="filter_field_trade">Trade</string>
+
+    <string name="error_company_id_not_found">Company ID not found!</string>
+    <string name="error_company_not_found">Company data not found!</string>
+    <string name="success_company_saved">Company information saved!</string>
+    <string name="error_company_data_not_found">Company data not found!</string>
+    <string name="error_empty_name_field">Company name and field cannot be empty!</string>
+    <string name="success_company_updated">Update successful!</string>
+
+    <string name="error_job_not_found">Job not found!</string>
+    <string name="error_job_not_exist">The job no longer exists!</string>
+    <string name="error_job_title_required">Job title cannot be empty!</string>
+    <string name="success_job_updated">Update successful!</string>
+
+    <string name="error_load_job">Unable to load job data!</string>
+    <string name="error_role_cannot_apply">This account cannot apply for jobs!</string>
+    <string name="error_already_applied">You have already applied for this job!</string>
+    <string name="apply_open_email">Opening Email app...</string>
+    <string name="apply_email_subject">Application for position: %1$s at %2$s</string>
+    <string name="apply_email_body">
+Hello HR team,\n\nI would like to apply for the position: %1$s.\nI will attach my CV in this email.\n\nRegards.
+</string>
+    <string name="apply_send_email_with">Send email using</string>
+
+    <!-- JobListActivity -->
+    <string name="filter_hanoi">Hanoi</string>
+    <string name="filter_hcm">Ho Chi Minh</string>
+    <string name="filter_danang">Da Nang</string>
+    <string name="filter_cantho">Can Tho</string>
+
+    <string name="filter_salary_1">10 - 15 million</string>
+    <string name="filter_salary_2">15 - 20 million</string>
+    <string name="filter_salary_3">20 - 30 million</string>
+    <string name="filter_salary_4">Above 30 million</string>
+
+    <string name="filter_level_intern">Intern</string>
+    <string name="filter_level_fresher">Fresher</string>
+    <string name="filter_level_junior">Junior</string>
+    <string name="filter_level_senior">Senior</string>
+
+    <string name="filter_emp_full">Full-time</string>
+    <string name="filter_emp_part">Part-time</string>
+    <string name="filter_emp_remote">Remote</string>
+    <string name="filter_emp_hybrid">Hybrid</string>
+
+    <string name="filter_apply">Apply</string>
+
+    <string name="login_error_empty">Please fill in all fields!</string>
+    <string name="login_error_wrong">Incorrect email or password!</string>
+    <string name="login_success">Login successful!</string>
+
+    <string name="company_deleted">Deleted company: %1$s</string>
+    <string name="manage_company_error">Failed to load company list!</string>
+
+    <string name="error_no_company">Error: Company ID not found!</string>
+    <string name="job_deleted">Job deleted successfully</string>
+    <string name="user_deleted">Deleted user: %1$s</string>
+    <string name="login_required_myjobs">Please log in to view your applied jobs!</string>
+    <string name="empty_jobs_message">You have not applied to any jobs yet.</string>
+    <string name="error_fill_all">Please fill in all fields!</string>
+    <string name="error_password_not_match">Passwords do not match!</string>
+    <string name="error_email_exists">Email already exists!</string>
+    <string name="register_success">Registration successful!</string>
+    <string name="title_user_profile">User Profile</string>
+
+    <string name="error_invalid_email">Invalid email format</string>
+    <string name="error_invalid_phone">Invalid phone number</string>
+    <string name="error_enter_name">Please enter full name</string>
+
+    <string name="choose_avatar">Choose profile picture</string>
+    <string name="error_load_image">Unable to load image</string>
+
+    <string name="update_success">Profile updated successfully!</string>
+    <string name="error_user_not_found2">User error!</string>
+    <string name="lienhe2">Contact us</string>
+    <!-- TITLES -->
+    <string name="edit_job_title1">Edit Job Posting</string>
+    <string name="edit_job_basic_info1">Basic Information</string>
+    <string name="edit_job_description_title1">Job Description</string>
+    <string name="edit_job_requirement_title1">Job Requirements</string>
+    <string name="edit_job_benefits_title1">Benefits</string>
+    <string name="edit_job_hr_phone_title1">HR Phone Number</string>
+    <string name="edit_job_tags_title1">Skill Tags (max 3)</string>
+
+    <!-- HINTS -->
+    <string name="hint_job_title1">Job title</string>
+    <string name="hint_job_salary1">Salary range</string>
+    <string name="hint_job_location1">Location</string>
+    <string name="hint_job_type1">Job type (Full-time, Part-time…)</string>
+
+    <string name="hint_job_tags1">Enter tags, e.g., Java, Spring, Backend</string>
+
+    <string name="hint_job_description1">Job description</string>
+    <string name="hint_job_requirement1">Job requirements</string>
+    <string name="hint_job_benefits1">Job benefits</string>
+
+    <string name="hint_job_hr_phone1">E.g.: 0901234567</string>
+
+    <!-- BUTTON -->
+    <string name="btn_update_job1">Update Job</string>
+
+    <!-- ERROR & SUCCESS -->
+    <string name="error_job_title_required1">Job title cannot be empty!</string>
+    <string name="success_job_updated1">Job updated successfully!</string>
+    <string name="error_job_not_found1">Job not found!</string>
+    <string name="error_job_not_exist1">This job does not exist!</string>
+
+    <string name="add_job_title2">Add New Job</string>
+    <string name="hint_job_title2">Job Title</string>
+    <string name="hint_job_description2">Job Description</string>
+    <string name="hint_job_salary2">Salary</string>
+    <string name="hint_job_location2">Location</string>
+    <string name="hint_job_type2">Job Type (Full-time / Part-time / Remote)</string>
+    <string name="hint_job_requirement2">Job Requirements</string>
+    <string name="hint_job_benefits2">Job Benefits</string>
+    <string name="btn_add_job2">Add Job</string>
+
+    <!-- ========================= -->
+    <!--  JOB DETAIL – SHARE / APPLY -->
+    <!-- ========================= -->
+
+    <string name="share_with">Share with</string>
+    <string name="share_via_text_footer">View more job details in the JobConnect app.</string>
+
+
+    <!-- Bookmark -->
+    <string name="bookmark_saved">Job saved</string>
+    <string name="bookmark_removed">Job unsaved</string>
+
+    <!-- Login -->
+    <string name="login_required_save_job">You need to log in to save jobs</string>
+    <string name="login_required_apply">You need to log in to apply</string>
+
+    <string name="add_job_title">Add Job</string>
+    <string name="btn_add_job">Add</string>
+
+
+    <string name="profile_menu_personal">Profile</string>
+    <string name="profile_menu_applied">Applied Jobs</string>
+    <string name="profile_menu_saved_company">Saved Companies</string>
+
+    <string name="profile_image_permission_request">Allow access to photos to change avatar</string>
+    <string name="profile_avatar_upload_success">Avatar updated successfully</string>
+    <string name="profile_avatar_upload_failed">Failed to upload avatar</string>
+    <string name="error_need_login_for_action">You need to login to continue</string>
+
+    <string name="hint_job_tags">Tags (e.g., Java, Senior, Remote) – optional</string>
+    <string name="error_title_required">Please enter the job title</string>
+    <string name="error_description_required">Please enter the job description</string>
+
+    <!-- SUCCESS -->
+    <string name="success_add_job">Job added successfully!</string>
+    <string name="error_weak_password">Password is too weak (min 6 chars, must contain number and uppercase letter)</string>
+
+    <string name="btn_accept_application">Accept application</string>
+    <string name="btn_reject_application">Reject application</string>
+
+    <!-- Notifications -->
+    <string name="notify_title_accept">Application Approved</string>
+    <string name="notify_text_accept">Congratulations! You have been approved for the position %1$s</string>
+
+    <string name="notify_title_reject">Application Rejected</string>
+    <string name="notify_text_reject">Unfortunately, you are not suitable for the position %1$s</string>
+
+    <!-- Toast -->
+    <string name="toast_accept_done">Approval notification sent</string>
+    <string name="toast_reject_done">Rejection notification sent</string>
+    <string name="accept_success">Candidate accepted successfully.</string>
+    <string name="reject_success">Candidate has been rejected.</string>
+
+</resources>

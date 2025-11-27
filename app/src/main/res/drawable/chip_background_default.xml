@@ -1,0 +1,25 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Khi chip được chọn -->
+    <item android:state_selected="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/colorPrimary" />
+            <corners android:radius="30dp" />
+        </shape>
+    </item>
+
+    <!-- Khi chip được nhấn -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/colorPrimaryDark" />
+            <corners android:radius="30dp" />
+        </shape>
+    </item>
+
+    <!-- Mặc định (chưa chọn) -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#E9E9E9" /> <!-- Màu nền xám nhạt -->
+            <corners android:radius="30dp" />
+        </shape>
+    </item>
+</selector>
